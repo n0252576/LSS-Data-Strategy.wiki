@@ -1,6 +1,6 @@
 A couple of rules and best practices for using this wiki
 
-*Please Add your files to their respective branches, if you need to create a new one, please do so. When you are done, merge those branches with the master branch so we have one single version of the new file with everything in sync. 
+* Please Add your files to their respective branches, if you need to create a new one, please do so. When you are done, merge those branches with the master branch so we have one single version of the new file with everything in sync. 
 **DO NOT DELETE THE BRANCH AFTER THE MERGE!!!**
 
 * When creating an alternative version of a file, do not write over the original one. Give your new version of the file a new and unique name and save it separate. Others may want to use the original base version to create their own iteration from it. 
